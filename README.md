@@ -1,4 +1,4 @@
-# cs2-external
+# Montteware
 
 a vibecoded external for cs2, written in python.
 
