@@ -1,0 +1,7 @@
+# cs2-external
+
+a vibecoded external for cs2, written in python.
+
+open source, do whatever you want with it.
+
+**note:** offsets are not updated here. you'll have to find and update them yourself whenever cs2 updates.
